@@ -2,7 +2,8 @@ shoes=int(input("enter the shoes price:"))
 clothes=int(input("enter the clothes price:"))
 smartphone=int(input("enter the smartphone price:"))
 smartwatch=int(input("enter the smartwatch price:"))
+bluetoothspeaker=int(input("enter the bluetooth speaker price:"))
 
-total_purchase_amount = shoes + clothes + smartphone + smartwatch
+total_purchase_amount = shoes + clothes + smartphone + smartwatch + bluetoothspeaker
 
-print("total_purchase_amount:")
+print("total_purchase_amount:",total_purchase_amount)
